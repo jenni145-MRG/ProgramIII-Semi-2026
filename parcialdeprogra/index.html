@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Parcial II - usss019125</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/alertifyjs@1.13.1/build/css/alertify.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/alertifyjs@1.13.1/build/css/themes/bootstrap.min.css">
+</head>
+<body class="bg-light">
+
+    <nav id="mainNavbar" class="navbar navbar-expand navbar-dark bg-dark d-none">
+        <div class="container-fluid">
+            <span class="navbar-brand">Sistema usss019125</span>
+            <ul class="navbar-nav me-auto" id="mnxImpuestos">
+                <li class="nav-item"><a class="nav-link" href="#" data-form="usuarios">Registrar usuario</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" data-form="busqueda_usuarios">Buscar usuarios</a></li>
+            </ul>
+            <a class="btn btn-outline-light btn-sm" href="#" onclick="cerrarSesion(); return false;">Cerrar sesión</a>
+        </div>
+    </nav>
+
+    <div class="container py-4">
+        <div id="login"></div>
+        <div id="usuarios"></div>
+        <div id="busqueda_usuarios"></div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/alertifyjs@1.13.1/build/alertify.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

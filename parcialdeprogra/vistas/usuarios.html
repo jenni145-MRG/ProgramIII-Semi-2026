@@ -1,0 +1,32 @@
+<form id="frmUsuarios" class="card shadow mx-auto" style="max-width: 520px;" autocomplete="off">
+    <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
+        <span id="tituloUsuarios">Registrar usuario</span>
+        <button type="button" class="btn-close btn-close-white" data-form="usuarios" aria-label="Cerrar"></button>
+    </div>
+    <div class="card-body">
+        <input type="hidden" id="accion_usuario" value="nuevo">
+        <input type="hidden" id="idUsuario" value="">
+        <div class="mb-3">
+            <label for="usuario" class="form-label">Usuario</label>
+            <input type="text" id="usuario" class="form-control" maxlength="35" required>
+        </div>
+        <div class="mb-3">
+            <label for="clave" class="form-label">Clave</label>
+            <input type="password" id="clave" class="form-control" placeholder="Clave" required>
+        </div>
+        <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre</label>
+            <input type="text" id="nombre" class="form-control" maxlength="85" required>
+        </div>
+        <div class="mb-3">
+            <label for="direccion" class="form-label">Dirección</label>
+            <input type="text" id="direccion" class="form-control" maxlength="100" required>
+        </div>
+        <div class="mb-3">
+            <label for="telefono" class="form-label">Teléfono</label>
+            <input type="text" id="telefono" class="form-control" maxlength="9" placeholder="0000-0000"
+                   pattern="[0-9]{4}-[0-9]{4}" title="Formato: 0000-0000" required>
+        </div>
+        <button type="submit" class="btn btn-success w-100">Guardar</button>
+    </div>
+</form>
